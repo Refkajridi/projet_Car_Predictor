@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cp-dark: #0f0f11;
+  --color-cp-dark-hover: #1e1e24;
+  --color-cp-light: #fafaf8;
+  --color-cp-border: #ebebeb;
+  --color-cp-violet: #6d52d8;
+  --color-cp-violet-light: #a78bfa;
+  --color-cp-violet-pastel: #c4b5fd;
+  --color-cp-muted: #999999;
+  
+  --font-syne: "Syne", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+@utility font-syne {
+  font-family: var(--font-syne);
+}
+
+@utility font-sans {
+  font-family: var(--font-sans);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cp-light);
+    color: #1e293b;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-syne);
+    font-weight: 800;
+  }
+}

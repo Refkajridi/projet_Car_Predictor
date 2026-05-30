@@ -1,0 +1,105 @@
+{
+  "reference_rows": 1500,
+  "current_rows": 500,
+  "metric": "PSI",
+  "thresholds": {
+    "attention": 0.1,
+    "alerte": 0.2
+  },
+  "global_status": "OK",
+  "max_psi": 0.03331,
+  "alert_count": 0,
+  "warning_count": 0,
+  "features": [
+    {
+      "feature": "levy",
+      "type": "numerique",
+      "psi": 0.03331,
+      "status": "OK"
+    },
+    {
+      "feature": "engineVol",
+      "type": "numerique",
+      "psi": 0.03255,
+      "status": "OK"
+    },
+    {
+      "feature": "gear",
+      "type": "categorique",
+      "psi": 0.021141,
+      "status": "OK"
+    },
+    {
+      "feature": "year",
+      "type": "numerique",
+      "psi": 0.017281,
+      "status": "OK"
+    },
+    {
+      "feature": "mileage",
+      "type": "numerique",
+      "psi": 0.012043,
+      "status": "OK"
+    },
+    {
+      "feature": "airbags",
+      "type": "numerique",
+      "psi": 0.011422,
+      "status": "OK"
+    },
+    {
+      "feature": "manufacturer",
+      "type": "categorique",
+      "psi": 0.011335,
+      "status": "OK"
+    },
+    {
+      "feature": "leather",
+      "type": "categorique",
+      "psi": 0.009484,
+      "status": "OK"
+    },
+    {
+      "feature": "drive",
+      "type": "categorique",
+      "psi": 0.008535,
+      "status": "OK"
+    },
+    {
+      "feature": "color",
+      "type": "categorique",
+      "psi": 0.007607,
+      "status": "OK"
+    },
+    {
+      "feature": "fuel",
+      "type": "categorique",
+      "psi": 0.005364,
+      "status": "OK"
+    },
+    {
+      "feature": "cylinders",
+      "type": "numerique",
+      "psi": 0.005211,
+      "status": "OK"
+    },
+    {
+      "feature": "category",
+      "type": "categorique",
+      "psi": 0.002835,
+      "status": "OK"
+    },
+    {
+      "feature": "wheel",
+      "type": "categorique",
+      "psi": 0.000861,
+      "status": "OK"
+    },
+    {
+      "feature": "doors",
+      "type": "categorique",
+      "psi": 0.000571,
+      "status": "OK"
+    }
+  ]
+}
